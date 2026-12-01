@@ -19,6 +19,8 @@ agreed_posting_campaign_term: false
 
 ポートフォリオサイトに、**マウスを追いかけてくる自分のアバター**を住まわせました。
 
+[![マウスを追いかけてくるアバターがいるポートフォリオのトップページ](https://raw.githubusercontent.com/Muniseozen/my-qiita/main/public/images/avatar-portfolio-mockup.png?v=1)](https://munise-portfolio.vercel.app/)
+
 カーソルを動かすと、アバターが視線と顔の向きでちゃんと追いかけてきます。実物はこちらで動いています(PCでカーソルを動かしてみてください):
 
 https://munise-portfolio.vercel.app/
