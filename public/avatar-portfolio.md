@@ -1,17 +1,19 @@
 ---
 title: Kling AI × Claude Codeで、マウスを追いかけてくるアバターを作った話【プロンプト全公開】
 tags:
-  - NextJS
+  - Next.js
   - ClaudeCode
   - KlingAI
   - 生成AI
   - 個人開発
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-01T20:40:01+09:00'
+id: a47a2c485d8d8814c6f2
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 # はじめに
 
