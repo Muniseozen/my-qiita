@@ -1,5 +1,5 @@
 ---
-title: Fableを全部に使うのはもったいない。作業はOpus、迷ったらFableに相談する /advisor 入門
+title: Fable先生は「ご意見番」でいい。作業はOpusに任せる /advisor 入門
 tags:
   - ClaudeCode
   - Claude
